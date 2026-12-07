@@ -1,0 +1,36 @@
+name: guevarra_mobprog
+description: "Rica Guevarra - Mobile Programming laboratory project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Material widget library (replaces the deprecated package:flutter/material.dart)
+  material_ui: ^1.12.0
+  # important!
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# important!
+flutter:
+  assets:
+    - assets/icons/
+    - assets/images/
+  # Fonts are optional. To use them, put the .ttf files inside assets/fonts/
+  # and uncomment the block below (family names match custom_text.dart / home_screen.dart).
+  # fonts:
+  #   - family: Klavika
+  #     fonts:
+  #       - asset: assets/fonts/Klavika-Regular.ttf
+  #   - family: Frutiger
+  #     fonts:
+  #       - asset: assets/fonts/FrutigerLTStd-Roman.ttf
+  uses-material-design: true

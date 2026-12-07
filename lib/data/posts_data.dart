@@ -1,0 +1,156 @@
+import 'package:guevarra_mobprog/models/post.dart';
+
+String _avatar(String seed) =>
+    'https://api.dicebear.com/9.x/avataaars/png?seed=$seed';
+String _img(String seed) => 'https://picsum.photos/seed/$seed/800/600';
+
+/// 20 posts shared by the newsfeed, notifications and profile screens.
+/// Edit the text / dates / likes below to make them your own.
+final List<Post> posts = [
+  Post(
+    userName: 'Rica Guevarra',
+    postContent: 'Kamusta! Lab 4 na tayo - clickable na ang PostCard!',
+    date: 'December 6',
+    numOfLikes: 120,
+    imageUrl: _img('rica_lab4'),
+    avatarImage: _avatar('Rica'),
+  ),
+  Post(
+    userName: 'Roben Juanatas',
+    postContent: 'Kicking off the holiday season with ICpEP-NCR!',
+    date: 'December 2',
+    numOfLikes: 250,
+    imageUrl: _img('holiday_season'),
+  ),
+  Post(
+    userName: 'Maria Santos',
+    postContent: 'Sino pa gising? Deadline na bukas ng Mobile Programming.',
+    date: 'December 5',
+    numOfLikes: 87,
+    avatarImage: _avatar('Maria'),
+  ),
+  Post(
+    userName: 'Juan Dela Cruz',
+    postContent: 'Finally fixed my overflow error after 3 hours.',
+    date: 'December 5',
+    numOfLikes: 342,
+    imageUrl: _img('overflow_error'),
+    avatarImage: _avatar('Juan'),
+  ),
+  Post(
+    userName: 'Angelica Reyes',
+    postContent: 'Coffee first, code later.',
+    date: 'December 4',
+    numOfLikes: 56,
+    imageUrl: _img('coffee_code'),
+  ),
+  Post(
+    userName: 'Mark Villanueva',
+    postContent: 'Our capstone defense schedule is out! Good luck, everyone.',
+    date: 'December 4',
+    numOfLikes: 410,
+    avatarImage: _avatar('Mark'),
+  ),
+  Post(
+    userName: 'Rica Guevarra',
+    postContent: 'Flutter tip: use ListView.builder when you have many posts.',
+    date: 'December 3',
+    numOfLikes: 95,
+    avatarImage: _avatar('Rica'),
+  ),
+  Post(
+    userName: 'Patricia Gomez',
+    postContent: 'Sunset sa Manila Bay after class.',
+    date: 'December 3',
+    numOfLikes: 678,
+    imageUrl: _img('manila_bay_sunset'),
+    avatarImage: _avatar('Patricia'),
+  ),
+  Post(
+    userName: 'Carlo Mendoza',
+    postContent: 'Hot reload is the best feature ever.',
+    date: 'December 2',
+    numOfLikes: 144,
+  ),
+  Post(
+    userName: 'Bianca Lopez',
+    postContent: 'Group study sa library, may extra seats pa!',
+    date: 'December 2',
+    numOfLikes: 63,
+    imageUrl: _img('library_study'),
+    avatarImage: _avatar('Bianca'),
+  ),
+  Post(
+    userName: 'Miguel Torres',
+    postContent: 'Merry Christmas in advance! Simbang gabi na bukas.',
+    date: 'December 1',
+    numOfLikes: 215,
+    avatarImage: _avatar('Miguel'),
+  ),
+  Post(
+    userName: 'Hannah Cruz',
+    postContent: 'Finished my UI mockup. Sana pumasa sa prof!',
+    date: 'December 1',
+    numOfLikes: 98,
+    imageUrl: _img('ui_mockup'),
+  ),
+  Post(
+    userName: 'Rica Guevarra',
+    postContent: 'BSIT life at National University Manila.',
+    date: 'November 30',
+    numOfLikes: 85,
+    imageUrl: _img('nu_manila'),
+    avatarImage: _avatar('Rica'),
+  ),
+  Post(
+    userName: 'Paolo Ramos',
+    postContent: 'Anong stack gamit niyo sa capstone? Flutter or React Native?',
+    date: 'November 30',
+    numOfLikes: 177,
+    avatarImage: _avatar('Paolo'),
+  ),
+  Post(
+    userName: 'Kyla Navarro',
+    postContent: 'Rainy day = perfect coding weather.',
+    date: 'November 29',
+    numOfLikes: 132,
+    imageUrl: _img('rainy_day'),
+    avatarImage: _avatar('Kyla'),
+  ),
+  Post(
+    userName: 'Jerome Bautista',
+    postContent: 'Pa-share naman ng notes sa Systems Integration.',
+    date: 'November 29',
+    numOfLikes: 41,
+  ),
+  Post(
+    userName: 'Sofia Aquino',
+    postContent: 'Weekend baking session! Brownies for the whole block.',
+    date: 'November 28',
+    numOfLikes: 305,
+    imageUrl: _img('brownies'),
+    avatarImage: _avatar('Sofia'),
+  ),
+  Post(
+    userName: 'Rica Guevarra',
+    postContent: 'Pushed my lab to GitHub. Branch: guevarra_laboratory.',
+    date: 'November 28',
+    numOfLikes: 160,
+    avatarImage: _avatar('Rica'),
+  ),
+  Post(
+    userName: 'Daniel Castillo',
+    postContent: 'Trading journal updated, discipline over emotions.',
+    date: 'November 27',
+    numOfLikes: 72,
+    avatarImage: _avatar('Daniel'),
+  ),
+  Post(
+    userName: 'Isabel Fernandez',
+    postContent: 'Salamat sa lahat ng bumati sa birthday ko!',
+    date: 'November 27',
+    numOfLikes: 489,
+    imageUrl: _img('birthday'),
+    avatarImage: _avatar('Isabel'),
+  ),
+];
